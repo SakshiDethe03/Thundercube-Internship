@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Corner</title>
+    <style>
+        body {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 24px;
+            color: #233044;
+            font-family: Arial, sans-serif;
+            background: #f3f7fb;
+        }
+        header, footer, main {
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+        h1 { margin-top: 0; color: #145a70; }
+        nav a {
+            display: inline-block;
+            margin: 0 12px 8px 0;
+            color: #145a70;
+            font-weight: bold;
+        }
+        iframe {
+            display: block;
+            width: 100%;
+            min-height: 580px;
+            margin: 18px 0;
+            border: 1px solid #cbd6df;
+            border-radius: 8px;
+        }
+        footer img { margin-right: 10px; vertical-align: middle; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Learning Corner</h1>
+        <p>A little collection of things I enjoy and learn.</p>
+        <nav aria-label="Main navigation">
+            <a href="home.html" target="content_frame">Home</a>
+            <a href="details.html" target="content_frame">Details</a>
+            <a href="contact.html" target="content_frame">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <iframe src="home.html" name="content_frame" title="Website content">
+            Your browser does not support iframes. Open <a href="home.html">the home page</a> instead.
+        </iframe>
+    </main>
+
+    <footer>
+        <p>Find me on social media:</p>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+            <img src="images/facebook.svg" alt="Facebook" width="36" height="36">
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+            <img src="images/instagram.svg" alt="Instagram" width="36" height="36">
+        </a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+            <img src="images/youtube.svg" alt="YouTube" width="36" height="36">
+        </a>
+    </footer>
+</body>
+</html>

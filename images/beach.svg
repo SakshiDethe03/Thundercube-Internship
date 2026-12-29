@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title">
+  <title id="title">Sunny beach</title>
+  <rect width="720" height="220" fill="#a9e3f2"/>
+  <circle cx="570" cy="82" r="42" fill="#ffd166"/>
+  <path d="M0 193 Q120 170 245 198 T490 192 T720 186 V360 H0Z" fill="#43b8c5"/>
+  <path d="M0 250 Q130 222 260 251 T520 246 T720 240 V360 H0Z" fill="#218caa"/>
+  <path d="M0 280 Q180 244 350 280 T720 270 V360 H0Z" fill="#f3d9a2"/>
+  <path d="M92 282 Q185 265 272 282" fill="none" stroke="#fff4d6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M430 300 Q520 280 615 298" fill="none" stroke="#fff4d6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M580 280 C580 216 600 163 621 125" fill="none" stroke="#805b3b" stroke-width="15" stroke-linecap="round"/>
+  <path d="M621 130 Q562 105 534 132 Q577 142 621 139 Q591 91 557 91 Q584 124 621 139 Q618 83 644 67 Q648 111 621 139 Q668 94 699 105 Q676 137 621 143 Q666 135 691 158 Q654 165 621 143" fill="#2f8f62"/>
+</svg>

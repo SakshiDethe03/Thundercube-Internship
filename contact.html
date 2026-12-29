@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - My Learning Corner</title>
+    <style>
+        body { padding: 18px; color: #233044; font-family: Arial, sans-serif; line-height: 1.6; }
+        h1 { color: #145a70; }
+        label { display: block; margin-top: 12px; }
+        input, select, textarea { box-sizing: border-box; max-width: 100%; padding: 8px; }
+        textarea { width: 100%; }
+        button { margin: 14px 8px 0 0; padding: 8px 14px; }
+    </style>
+</head>
+<body>
+    <h1>Get in Touch</h1>
+    <p>Fill out the form below to send a message.</p>
+    <form action="#" method="get">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="120">
+
+        <fieldset>
+            <legend>How would you like a reply?</legend>
+            <label><input type="radio" name="reply" value="email" checked> Email</label>
+            <label><input type="radio" name="reply" value="phone"> Phone</label>
+        </fieldset>
+
+        <label for="topic">Message topic:</label>
+        <select id="topic" name="topic">
+            <option value="hello">Say hello</option>
+            <option value="question">Ask a question</option>
+            <option value="feedback">Share feedback</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <label><input type="checkbox" name="updates" value="yes"> I'd like to receive occasional updates</label>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
